@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,100:1d4ed8&height=220&section=header&text=Jakub%20%7C%20Web%20Developer&fontSize=38&fontColor=ffffff&animation=fadeIn" />
 </p>
@@ -34,6 +35,31 @@ I build small projects to actually understand how things work.
 ## 🛠️ Projects
 
 <p align="center">
+  <b>🧠 ExpressYourMind</b><br>
+  AI-powered student wellbeing & exam preparation platform
+</p>
+
+<p align="center">
+  <i>Watch your knowledge light up as you speak.</i>
+</p>
+
+<p align="center">
+  Built to cure exam blank-outs with live freeze detection, 15s 4-4-4 breathing resets, Q&A sparring, and a Gap Vault.
+</p>
+
+<p align="center">
+  Built for Ryze Hacks 2026
+</p>
+
+<p align="center">
+<a href="https://github.com/Mrbalwanek/ExpressYourMind">
+  <img src="https://img.shields.io/badge/▶%20VIEW%20PROJECT-1d4ed8?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+<p align="center">━━━━━━━━━━━━━━━━━━━━━━</p>
+
+<p align="center">
   <b>🛡️ Survival Defense</b><br>
   Java Swing 2D base defense game
 </p>
@@ -56,24 +82,26 @@ I build small projects to actually understand how things work.
 </p>
 
 <p align="center">
-  A simple arcade experience that gradually transforms into something unexpected. 
-</p> 
-<p align="center"> 
-  Built with HTML, CSS and JavaScript 
-</p> 
+  A simple arcade experience that gradually transforms into something unexpected.
+</p>
 
-<p align="center"> 
-  <a href="https://github.com/Mrbalwanek/its.all.a.lie"> 
-    <img src="https://img.shields.io/badge/▶%20VIEW%20PROJECT-1d4ed8?style=for-the-badge&logo=github&logoColor=white" /> 
-  </a> 
-  <a href="https://mrbalwanek.github.io/its.all.a.lie/"> 
-    <img src="https://img.shields.io/badge/🎮%20PLAY%20ONLINE-8b5cf6?style=for-the-badge&logo=githubpages&logoColor=white" /> 
-  </a> 
+<p align="center">
+  Built with HTML, CSS and JavaScript
+</p>
+
+<p align="center">
+  <a href="https://github.com/Mrbalwanek/its.all.a.lie">
+    <img src="https://img.shields.io/badge/▶%20VIEW%20PROJECT-1d4ed8?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://mrbalwanek.github.io/its.all.a.lie/">
+    <img src="https://img.shields.io/badge/🎮%20PLAY%20ONLINE-8b5cf6?style=for-the-badge&logo=githubpages&logoColor=white" />
+  </a>
 </p>
 
 ---
 
 ### 🌐 Web projects
+
 Small web apps and exercises using:
 - HTML / CSS
 - PHP
@@ -101,15 +129,16 @@ Small web apps and exercises using:
 
 ## 🌍 Languages
 
-- Polish — native  
-- English — intermediate  
-- German — basic  
+- Polish — native
+- English — intermediate
+- German — basic
 
 ---
 
 <p align="center">
   <h2><b>📫 Contact</b></h2>
 </p>
+
 <p align="center">
 <a href="https://discord.com/users/1115267031244222584">
   <img src="https://img.shields.io/badge/Discord-Message%20Me-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
