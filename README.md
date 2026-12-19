@@ -17,6 +17,16 @@ I build small projects to actually understand how things work.
 
 ---
 
+<p align="center">
+  <b>🚀 Beyond personal projects — exploring hackathons and building new ideas.</b>
+  <br><br>
+  <a href="https://devpost.com/Mrbalwanek">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_HACKATHON_PROJECTS-Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white"/>
+  </a>
+</p>
+
+---
+
 ## 💻 Tech Stack
 
 <p align="center">
