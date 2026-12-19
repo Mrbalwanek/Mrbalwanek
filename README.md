@@ -17,16 +17,6 @@ I build small projects to actually understand how things work.
 
 ---
 
-<p align="center">
-  <b>🚀 Beyond personal projects — exploring hackathons and building new ideas.</b>
-  <br><br>
-  <a href="https://devpost.com/Mrbalwanek">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_HACKATHON_PROJECTS-Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white"/>
-  </a>
-</p>
-
----
-
 ## 💻 Tech Stack
 
 <p align="center">
@@ -42,7 +32,13 @@ I build small projects to actually understand how things work.
 
 ---
 
-## 🛠️ Projects
+## 🏆 Hackathon Projects
+
+<p align="center">
+  <a href="https://devpost.com/Mrbalwanek">
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20HACKATHON%20PROJECTS-Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white"/>
+  </a>
+</p>
 
 <p align="center">
   <b>🧠 ExpressYourMind</b><br>
@@ -62,12 +58,49 @@ I build small projects to actually understand how things work.
 </p>
 
 <p align="center">
-<a href="https://github.com/Mrbalwanek/ExpressYourMind">
-  <img src="https://img.shields.io/badge/▶%20VIEW%20PROJECT-1d4ed8?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+  <a href="https://github.com/Mrbalwanek/ExpressYourMind">
+    <img src="https://img.shields.io/badge/▶%20VIEW%20SOURCE%20CODE-1d4ed8?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://expressyourmind.freedev.app">
+    <img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-8b5cf6?style=for-the-badge"/>
+  </a>
 </p>
 
 <p align="center">━━━━━━━━━━━━━━━━━━━━━━</p>
+
+<p align="center">
+  <b>🔎 GapZoom</b><br>
+  AI-powered interactive learning tool
+</p>
+
+<p align="center">
+  <i>Google Maps for dense knowledge.</i>
+</p>
+
+<p align="center">
+  Click between confusing sentences and zoom into the missing reasoning steps instead of getting lost in another generic explanation.
+</p>
+
+<p align="center">
+  Inline Semantic Zoom, Intuition Check, Jargon Tap and Root-Cause Prerequisite Map.
+</p>
+
+<p align="center">
+  Built for ConstructEd 2026
+</p>
+
+<p align="center">
+  <a href="https://github.com/Mrbalwanek/GapZoom">
+    <img src="https://img.shields.io/badge/▶%20VIEW%20SOURCE%20CODE-1d4ed8?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://gapzoom.vercel.app">
+    <img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-8b5cf6?style=for-the-badge"/>
+  </a>
+</p>
+
+---
+
+## 🎮 Other Projects
 
 <p align="center">
   <b>🛡️ Survival Defense</b><br>
@@ -79,9 +112,9 @@ I build small projects to actually understand how things work.
 </p>
 
 <p align="center">
-<a href="https://github.com/Mrbalwanek/survival_defense">
-  <img src="https://img.shields.io/badge/▶%20VIEW%20PROJECT-1d4ed8?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+  <a href="https://github.com/Mrbalwanek/survival_defense">
+    <img src="https://img.shields.io/badge/▶%20VIEW%20PROJECT-1d4ed8?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
 
 <p align="center">━━━━━━━━━━━━━━━━━━━━━━</p>
@@ -101,10 +134,10 @@ I build small projects to actually understand how things work.
 
 <p align="center">
   <a href="https://github.com/Mrbalwanek/its.all.a.lie">
-    <img src="https://img.shields.io/badge/▶%20VIEW%20PROJECT-1d4ed8?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/▶%20VIEW%20PROJECT-1d4ed8?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://mrbalwanek.github.io/its.all.a.lie/">
-    <img src="https://img.shields.io/badge/🎮%20PLAY%20ONLINE-8b5cf6?style=for-the-badge&logo=githubpages&logoColor=white" />
+    <img src="https://img.shields.io/badge/🎮%20PLAY%20ONLINE-8b5cf6?style=for-the-badge&logo=githubpages&logoColor=white"/>
   </a>
 </p>
 
@@ -150,9 +183,9 @@ Small web apps and exercises using:
 </p>
 
 <p align="center">
-<a href="https://discord.com/users/1115267031244222584">
-  <img src="https://img.shields.io/badge/Discord-Message%20Me-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-</a>
+  <a href="https://discord.com/users/1115267031244222584">
+    <img src="https://img.shields.io/badge/Discord-Message%20Me-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+  </a>
 </p>
 
 ---
